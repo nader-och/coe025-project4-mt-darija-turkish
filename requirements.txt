@@ -1,0 +1,9 @@
+torch
+transformers
+sentencepiece
+sacrebleu
+pandas
+pyarrow
+numpy
+scikit-learn
+anthropic
