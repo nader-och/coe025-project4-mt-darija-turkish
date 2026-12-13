@@ -1,0 +1,101 @@
+item_id,round1,round2,round3,position_consistent,same_position_twice,blind_decision,round3_changed,reference_conflict,needs_bilingual_review
+devtest-0121,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0327,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0514,direct,direct,direct,True,False,direct,False,reference renders Foster Family System as 'الخيرية' (orphanage) and 'see' as 'understand',True
+devtest-0974,pivot,pivot,pivot,True,False,pivot,False,reference says 'شكل مثبت' (affirmed form) instead of noun form,True
+devtest-0524,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0662,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0880,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0975,pivot,pivot,pivot,True,False,pivot,False,reference omits 'than other languages' and 'most words' (says pronunciation is easy),True
+devtest-0105,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0905,pivot,pivot,pivot,True,False,pivot,False,reference drops 'flooded' and renders harbor as natural scenery,True
+devtest-0228,tie,tie,tie,True,False,tie,False,,False
+devtest-0916,pivot,pivot,pivot,True,False,pivot,False,reference says 'زيادات' (extra charges) rather than tuition fee,True
+devtest-0615,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0636,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0569,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0430,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0802,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0586,pivot,pivot,pivot,True,False,pivot,False,reference names the disease as encephalitis ('التهاب الدماغ') instead of MS; 'يقيس' typo,True
+devtest-0560,pivot,pivot,pivot,True,False,pivot,False,"reference says iron helped the wooden wheels wear, misattributing the cause",True
+devtest-0862,pivot,pivot,pivot,True,False,pivot,False,reference omits 'antique' (just 'التعريف'),True
+devtest-0748,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0795,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0786,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0502,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0769,direct,direct,direct,True,False,direct,False,,False
+devtest-0791,pivot,pivot,pivot,True,False,pivot,False,"reference says the agency books on your behalf, but the source says it holds (keeps) your reservation",True
+devtest-0600,direct,direct,direct,True,False,direct,False,minor: 'or' instead of 'and' for phage and virus; reference is mostly MSA,True
+devtest-0451,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0245,pivot,pivot,pivot,True,False,pivot,False,minor: 'unlikely' is a bit stronger than 'it is thought',True
+devtest-0002,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0628,direct,direct,direct,True,False,direct,False,"reference gives 6,378 km instead of 6,387 km and drops 'main branch'",True
+devtest-0082,pivot,pivot,pivot,True,False,pivot,False,minor: reference converts 6 inches to 15 cm,True
+devtest-0113,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0294,pivot,pivot,pivot,True,False,pivot,False,minor: 'كان خاص' (had to) instead of 'was planned'; reference slightly garbled,True
+devtest-0836,pivot,pivot,tie,True,False,pivot,True,minor: reference drops 'dried',True
+devtest-0100,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0460,direct,direct,direct,True,False,direct,False,,False
+devtest-0011,pivot,pivot,pivot,True,False,pivot,False,"minor: reference says it was shown to be effective, but the source says it initially looked promising",True
+devtest-0834,direct,direct,direct,True,False,direct,False,minor: 'always' instead of 'generally',True
+devtest-0912,direct,pivot,direct,False,True,review,True,minor: reference drops 'more' and 'be able to',True
+devtest-0701,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0988,direct,direct,direct,True,False,direct,False,reference is garbled: it uses a conditional ('if you avoid') instead of 'so resist',True
+devtest-0695,pivot,pivot,pivot,True,False,pivot,False,minor: reference says 'far north',True
+devtest-0321,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0215,direct,pivot,tie,False,True,review,True,,True
+devtest-0406,direct,pivot,direct,False,True,review,True,,True
+devtest-0257,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0356,pivot,pivot,pivot,True,False,pivot,False,minor: reference converts 30 m to 100 feet,True
+devtest-0951,pivot,pivot,pivot,True,False,pivot,False,minor: reference weakens 'almost immeasurable meaning' to 'big meaning',True
+devtest-0365,pivot,pivot,pivot,True,False,pivot,False,minor: reference drops 'surprisingly',True
+devtest-0824,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0385,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0763,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0525,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0653,pivot,pivot,pivot,True,False,pivot,False,reference says 'near side' while Turkish source says 'yan tarafta' (side); otherwise fine,True
+devtest-0078,direct,pivot,tie,False,True,review,True,minor: present tense and omits 'W.',True
+devtest-0740,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0348,pivot,pivot,pivot,True,False,pivot,False,reference drops 'two spoons' and 'dry',True
+devtest-0091,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0570,tie,tie,tie,True,False,tie,False,minor: 'square of independence' instead of garden of Independence Hall,True
+devtest-0550,pivot,pivot,pivot,True,False,pivot,False,minor: omits 'traditionally',True
+devtest-0299,pivot,pivot,pivot,True,False,pivot,False,"reference says 'electoral commission said' instead of 'presidential commission recommended', and drops 'package of measures'",True
+devtest-0978,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0468,pivot,pivot,pivot,True,False,pivot,False,minor: adds up-bow/down-bow labels from context; frog described loosely,True
+devtest-0144,direct,direct,direct,True,False,direct,False,,False
+devtest-0897,tie,direct,direct,False,False,review,True,minor: adds 'also',True
+devtest-0660,pivot,pivot,pivot,True,False,pivot,False,reference mistranslates 'do it himself' as 'remain from his possessions'; 'other end of spectrum' -> 'on the contrary',True
+devtest-0720,direct,direct,direct,True,False,direct,False,drops PBS and 'special program',True
+devtest-0733,pivot,pivot,pivot,True,False,pivot,False,'scientific heritage' instead of World Heritage,True
+devtest-0591,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0316,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0025,pivot,pivot,pivot,True,False,pivot,False,minor: omits 'Recep',True
+devtest-0868,pivot,pivot,pivot,True,False,pivot,False,minor: 'مشاورة' (consultation) loosely renders 'advisory',True
+devtest-0727,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0377,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0372,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0472,direct,direct,direct,True,False,direct,False,"reference renders 'threats' as chanting (يهتفو), minor",True
+devtest-0432,pivot,pivot,pivot,True,False,pivot,False,reference omits 'it is a bit confusing',True
+devtest-0092,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0408,direct,direct,direct,True,False,direct,False,,False
+devtest-0972,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0599,direct,direct,direct,True,False,direct,False,reference drops 'leading' (minor),True
+devtest-0567,direct,review,review,False,False,review,False,,True
+devtest-0510,pivot,pivot,pivot,True,False,pivot,False,"reference renders the paperclip man as 'ليباج', drops 'small'",True
+devtest-0888,direct,direct,direct,True,False,direct,False,"reference says the flow enters the beach, which conflicts with the source direction",True
+devtest-0119,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0435,pivot,pivot,pivot,True,False,pivot,False,reference renders 'overused' as 'wrongly used' (minor),True
+devtest-0518,direct,pivot,direct,False,True,review,True,,True
+devtest-0821,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0768,direct,direct,direct,True,False,direct,False,,False
+devtest-0887,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0614,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0896,direct,direct,direct,True,False,direct,False,reference drops 'probably' and uses past tense (minor),True
+devtest-0970,pivot,pivot,pivot,True,False,pivot,False,reference drops 'in all dishes' (minor),True
+devtest-0407,direct,direct,direct,True,False,direct,False,,False
+devtest-0537,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0264,direct,pivot,direct,False,True,review,True,,True
+devtest-0864,pivot,pivot,pivot,True,False,pivot,False,reference uses 'deer' for reindeer (minor),True
+devtest-0996,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0577,pivot,pivot,pivot,True,False,pivot,False,reference renders 'suistimal' as manipulation (reasonable),True

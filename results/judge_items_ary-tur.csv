@@ -1,0 +1,101 @@
+item_id,round1,round2,round3,position_consistent,same_position_twice,blind_decision,round3_changed,reference_conflict,needs_bilingual_review
+devtest-0121,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0327,direct,direct,direct,True,False,direct,False,,False
+devtest-0514,tie,pivot,tie,False,False,review,True,reference uses 'foster care system'; source says charity/orphanage home (الخيرية),True
+devtest-0974,direct,direct,direct,True,False,direct,False,reference says 'noun form' where source says 'fixed/established form' (مثبت); source itself unclear,True
+devtest-0524,direct,direct,direct,True,False,direct,False,,False
+devtest-0662,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0880,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0975,direct,direct,direct,True,False,direct,False,reference adds 'than other languages' and 'most words' instead of 'exactly',True
+devtest-0105,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0905,direct,direct,direct,True,False,direct,False,reference says the caldera forms a natural harbor; source says it gives a beautiful natural scenery,True
+devtest-0228,direct,direct,direct,True,False,direct,False,reference 'beraberlik molası' is a poor literal for tiebreak (minor),True
+devtest-0916,direct,review,direct,False,False,review,True,reference says tuition fee; source says 'some extras/increases' to register (plausibly fees),True
+devtest-0615,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0636,direct,direct,direct,True,False,direct,False,,False
+devtest-0569,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0430,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0802,direct,tie,tie,False,False,review,True,,True
+devtest-0586,direct,direct,direct,True,False,direct,False,reference names MS; source says brain inflammation (encephalitis),True
+devtest-0560,tie,tie,tie,True,False,tie,False,reference adds 'iron wagons'; otherwise consistent,True
+devtest-0862,pivot,pivot,pivot,True,False,pivot,False,"reference adds 'antique', not in the source",True
+devtest-0748,tie,direct,direct,False,False,review,True,,True
+devtest-0795,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0786,tie,tie,direct,True,False,tie,True,,True
+devtest-0502,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0769,tie,tie,tie,True,False,tie,False,,False
+devtest-0791,pivot,pivot,pivot,True,False,pivot,False,reference says the agency can 'hold' the booking; source says book on your behalf (minor),True
+devtest-0600,direct,direct,direct,True,False,direct,False,reference says 'phage and viruses'; source says 'or' (minor),True
+devtest-0451,direct,direct,direct,True,False,direct,False,,False
+devtest-0245,direct,direct,direct,True,False,direct,False,,False
+devtest-0002,pivot,pivot,pivot,True,False,pivot,False,reference says 'some other experts'; source says many (minor),True
+devtest-0628,direct,direct,direct,True,False,direct,False,"reference says 6,387 km; source says 6,378 km",True
+devtest-0082,direct,direct,direct,True,False,direct,False,,False
+devtest-0113,tie,tie,tie,True,False,tie,False,,False
+devtest-0294,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0836,pivot,pivot,pivot,True,False,pivot,False,reference says dried herbs; source says herbs and aromatics (minor),True
+devtest-0100,tie,tie,pivot,True,False,tie,True,,True
+devtest-0460,direct,direct,direct,True,False,direct,False,,False
+devtest-0011,direct,tie,direct,False,False,review,True,reference says 'antibody mixture' and 'initially promising'; source says antibiotic and 'proved effective',True
+devtest-0834,pivot,pivot,pivot,True,False,pivot,False,reference says hazelnut for fustuq and 'unsweetened plain coffee' for strong coffee (minor),True
+devtest-0912,pivot,pivot,pivot,True,False,pivot,False,reference adds 'more'; otherwise ok,True
+devtest-0701,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0988,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0695,direct,direct,direct,True,False,direct,False,,False
+devtest-0321,direct,tie,direct,False,False,review,True,,True
+devtest-0215,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0406,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0257,tie,pivot,pivot,False,False,review,True,,True
+devtest-0356,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0951,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0365,direct,pivot,direct,False,True,review,True,,True
+devtest-0824,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0385,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0763,tie,tie,tie,True,False,tie,False,,False
+devtest-0525,tie,tie,tie,True,False,tie,False,,False
+devtest-0653,direct,direct,direct,True,False,direct,False,minor: reference says 'yan taraf' (side) where the source says the near side,True
+devtest-0078,tie,tie,tie,True,False,tie,False,reference says 'açıklama' (statement) and past tense; the source has 'decision' and present tense,True
+devtest-0740,direct,direct,direct,True,False,direct,False,,False
+devtest-0348,direct,direct,direct,True,False,direct,False,"reference adds 'two spoons' and 'clean', which are not in the source",True
+devtest-0091,pivot,tie,pivot,False,False,review,True,minor: reference says 'were able to conclude' where the source says 'said',True
+devtest-0570,direct,direct,direct,True,False,direct,False,minor: reference says 'Independence Hall's yard'; the source says 'Independence square',True
+devtest-0550,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0299,tie,tie,tie,True,False,tie,False,reference has a 'presidential commission' that 'recommended' resignation; the source has an electoral committee that 'said' it,True
+devtest-0978,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0468,direct,direct,direct,True,False,direct,False,,False
+devtest-0144,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0897,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0660,review,tie,tie,False,False,review,True,minor: reference 'Spektrumun diğer ucunda' and 'do it himself' are freer readings,True
+devtest-0720,direct,direct,direct,True,False,direct,False,"reference adds 'PBS special', which is not in the source",True
+devtest-0733,review,review,pivot,True,False,review,True,"the source literally says 'scientific heritage' (العلمي, likely a typo for 'world'); the reference reads it as World Heritage",True
+devtest-0591,direct,direct,direct,True,False,direct,False,,False
+devtest-0316,tie,direct,direct,False,False,review,True,,True
+devtest-0025,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0868,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0727,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0377,direct,direct,direct,True,False,direct,False,,False
+devtest-0372,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0472,direct,tie,tie,False,False,review,True,,True
+devtest-0432,tie,tie,tie,True,False,tie,False,"reference adds 'biraz kafa karıştırıcı' (a bit confusing), which is not in the source",True
+devtest-0092,direct,direct,direct,True,False,direct,False,reference adds 'around a galaxy' framing and 'ufak boyutta'; consistent overall,True
+devtest-0408,direct,direct,direct,True,False,direct,False,,False
+devtest-0972,tie,pivot,pivot,False,False,review,True,,True
+devtest-0599,direct,direct,direct,True,False,direct,False,reference adds 'önde gelen' (leading) and keeps English 'The'; otherwise matches,True
+devtest-0567,direct,direct,direct,True,False,direct,False,reference uses 'savurgan' (wasteful) for 'luxurious' (minor),True
+devtest-0510,pivot,tie,pivot,False,False,review,True,reference adds stray 'çok'; otherwise consistent,True
+devtest-0888,direct,direct,direct,True,False,direct,False,"source does not say 'rip' and says the flow enters the beach, while the reference says it returns from waves breaking on shore (minor)",True
+devtest-0119,direct,direct,direct,True,False,direct,False,,False
+devtest-0435,direct,direct,direct,True,False,direct,False,reference uses 'overused' for 'misused' and 'proportion' for 'order' (minor),True
+devtest-0518,pivot,pivot,pivot,True,False,pivot,False,,False
+devtest-0821,direct,direct,direct,True,False,direct,False,reference says 'several more minutes' for 'many minutes' (minor),True
+devtest-0768,tie,tie,tie,True,False,tie,False,,False
+devtest-0887,pivot,direct,tie,False,True,review,True,"reference reads 'pre-operation' as describing the people, while the source attaches 'before the operation' to the scanner (minor)",True
+devtest-0614,direct,direct,direct,True,False,direct,False,reference says 'may not be predicted' with 100 percent accuracy; consistent,True
+devtest-0896,pivot,tie,direct,False,False,review,True,"reference uses general second person and 'probably', while the source is a first-person past account",True
+devtest-0970,direct,direct,direct,True,False,direct,False,reference adds 'in all dishes' for olive oil (minor),True
+devtest-0407,pivot,pivot,pivot,True,False,pivot,False,reference uses 'işgalciler' (occupiers) for colonisers (minor),True
+devtest-0537,tie,tie,tie,True,False,tie,False,,False
+devtest-0264,pivot,pivot,tie,True,False,pivot,True,,True
+devtest-0864,tie,tie,tie,True,False,tie,False,"reference has 'reindeer' and 'many people in other professions', while the source says deer/gazelles and 'many other crafts' (minor)",True
+devtest-0996,tie,tie,tie,True,False,tie,False,,False
+devtest-0577,pivot,pivot,pivot,True,False,pivot,False,reference uses 'suistimal' (abuse) for 'playing with/manipulating' and drops 'only' (minor),True
