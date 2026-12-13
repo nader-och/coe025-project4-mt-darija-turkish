@@ -1,0 +1,40 @@
+{
+  "created": "2026-12-12 13:53:40 UTC",
+  "dataset": "openlanguagedata/flores_plus",
+  "languages": [
+    "ary_Arab",
+    "tur_Latn"
+  ],
+  "input_files": [
+    {
+      "file": "flores/dev/ary_Arab.jsonl",
+      "sha256": "b6bbe02e5a60a7dff5ff0399dd001ce79938c421265f582636ef1b68ebe2ed88",
+      "rows": 997
+    },
+    {
+      "file": "flores/dev/tur_Latn.jsonl",
+      "sha256": "e80799362524cd5c8cf6dd883c7c4eb353adaeaa6c3227ca788563dc6f4292b5",
+      "rows": 997
+    },
+    {
+      "file": "flores/devtest/ary_Arab.jsonl",
+      "sha256": "dcae15ed2b685249acb2eaa7a4ed75bac3a016fd5ba9a29928f46227c78f7593",
+      "rows": 1012
+    },
+    {
+      "file": "flores/devtest/tur_Latn.jsonl",
+      "sha256": "fa764b3a62fb07b8290ede7f64846efab229227670985bc2ca3acd141efa69c7",
+      "rows": 1012
+    }
+  ],
+  "paired_counts": {
+    "devtest": 1012,
+    "dev": 997
+  },
+  "seed": 2026,
+  "n_test": 200,
+  "n_judge": 100,
+  "n_calibration": 40,
+  "n_prompt_tuning": 10,
+  "test_frozen_sha256": "6551806943c57530fcfe8c7de27766036dd791e0d7567e42e76bdd6ed01c8597"
+}
